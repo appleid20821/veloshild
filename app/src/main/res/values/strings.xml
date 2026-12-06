@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VeloShield</string>
+    <string name="app_version_label">v6.0</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_proxies">Servers</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_profile">Add profile</string>
+    <string name="action_leak_test">Leak test</string>
+    <string name="action_per_app_vpn">Per-App VPN</string>
+    <string name="action_quick_settings">Quick controls</string>
+    <string name="status_tap_to_connect">Tap to connect</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_waiting">Verifying tunnel…</string>
+    <string name="status_connected">Protected</string>
+    <string name="status_disconnecting">Disconnecting…</string>
+    <string name="status_failed">Connection failed</string>
+    <string name="status_tap_to_retry">Tap to retry</string>
+    <string name="hold_to_stop">Hold to disconnect (Kill Switch)</string>
+    <string name="cd_hiddify_logo">VeloShield logo</string>
+    <string name="cd_connect_button">Connection toggle button</string>
+    <string name="cd_world_map">Network backdrop</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_per_app_vpn">Choose apps for VPN</string>
+</resources>
